@@ -12,12 +12,31 @@ An animated Windows mouse cursor pack themed after Ghost from Call of Duty.
 
 The pointers have to be set one by one. They cannot be changed all at once.
 
-1. Click the **Download** button above and unzip the file.
-2. Press the Windows key, search for **Mouse settings**, open it, then click **Additional mouse settings**.
-3. Go to the **Pointers** tab.
-4. In the **Customize** list, click a pointer, click **Browse...**, choose the matching file from the table below, then click **Open**.
-5. Repeat for all 17 pointers.
-6. Click **Save As...** to save the scheme with a name, then click **Apply**.
+**Step 1. Download and unzip**
+
+Click the **Download** button above, then right-click the zip file and choose **Extract All**. Do not open the files from inside the zip.
+
+**Step 2. Open the mouse pointer settings**
+
+The fastest way (works on all versions of Windows):
+
+1. Press `Win + R` on your keyboard.
+2. Type `main.cpl` and press **Enter**.
+3. The **Mouse Properties** window opens. Click the **Pointers** tab.
+
+Or, go through Settings:
+
+- **Windows 11:** Settings > Bluetooth & devices > Mouse > under *Related settings*, click **Additional mouse settings** > **Pointers** tab.
+- **Windows 10:** Settings > Devices > Mouse > under *Related settings*, click **Additional mouse options** > **Pointers** tab.
+
+**Step 3. Set each pointer**
+
+1. In the **Customize** list, click one pointer (for example, *Normal Select*).
+2. Click **Browse...**.
+3. Go to the folder where you unzipped the files, choose the matching file from the table below, then click **Open**.
+4. Repeat for all 17 pointers.
+5. Click **Save As...**, give the scheme a name (for example, *Ghost*), and click **OK**.
+6. Click **Apply**, then **OK**.
 
 | Pointer in Windows | File |
 |---|---|
@@ -39,6 +58,11 @@ The pointers have to be set one by one. They cannot be changed all at once.
 | Location Select | `loc` |
 | Person Select | `person` |
 
+**Tips**
+
+- Do not delete or move the unzipped folder after applying. Windows reads the pointers from that folder, and they will go back to default if the files are gone.
+- To go back to the normal pointers, open the same window, choose **Windows Default** in the *Scheme* box, and click **Apply**.
+
 ### Credits
 
 Original cursors made by **砂人电饭煲** (Xiaohongshu: @砂人电饭煲, formerly known as 虾仁电饭煲). Shared here with the original author's permission. If you are in China, please visit the original author's profile on Xiaohongshu.
@@ -59,12 +83,31 @@ This is an unofficial, non-commercial fan project. Call of Duty and the Ghost ch
 
 指针需要一个一个地设置，无法一次性全部更改。
 
-1. 点击上面的**下载**按钮，下载后解压。
-2. 按 Windows 键，搜索**鼠标设置**并打开，点击**其他鼠标设置**。
-3. 切换到**指针**标签页。
-4. 在**自定义**列表里点选一个指针，点击**浏览...**，按下面的对照表选择对应的文件，点击**打开**。
-5. 17 个指针都重复这个步骤。
-6. 点击**另存为...**给这套方案起个名字，再点击**应用**。
+**第 1 步：下载并解压**
+
+点击上面的**下载**按钮，下载后右键压缩包，选择**全部解压缩**。不要直接在压缩包里打开文件。
+
+**第 2 步：打开鼠标指针设置**
+
+最快的方法（所有 Windows 版本通用）：
+
+1. 按键盘上的 `Win + R`。
+2. 输入 `main.cpl`，按**回车**。
+3. 会打开**鼠标属性**窗口，点击**指针**标签页。
+
+或者通过设置打开：
+
+- **Windows 11：** 设置 > 蓝牙和其他设备 > 鼠标 > 在"相关设置"里点击**其他鼠标设置** > **指针**标签页。
+- **Windows 10：** 设置 > 设备 > 鼠标 > 在"相关设置"里点击**其他鼠标选项** > **指针**标签页。
+
+**第 3 步：逐个设置指针**
+
+1. 在**自定义**列表里点选一个指针（比如"正常选择"）。
+2. 点击**浏览...**。
+3. 找到你解压文件的文件夹，按下面的对照表选择对应的文件，点击**打开**。
+4. 17 个指针都重复这个步骤。
+5. 点击**另存为...**，给这套方案起个名字（比如 Ghost），点击**确定**。
+6. 点击**应用**，再点击**确定**。
 
 | Windows 里的指针 | 文件 |
 |---|---|
@@ -85,6 +128,11 @@ This is an unofficial, non-commercial fan project. Call of Duty and the Ghost ch
 | 链接选择 | `link` |
 | 位置选择 | `loc` |
 | 个人选择 | `person` |
+
+**小提示**
+
+- 应用之后不要删除或移动解压出来的文件夹。Windows 是从这个文件夹读取指针的，文件没了，指针会变回默认的。
+- 想换回普通指针，打开同一个窗口，在"方案"里选 **Windows 默认**，再点击**应用**。
 
 ### 版权说明
 
