@@ -10,7 +10,7 @@ An animated mouse pointer pack for Windows, themed after Ghost from *Call of Dut
 
 ## Download
 
-Go to the [Releases](../../releases) page and download the latest ZIP file.
+[**⬇ Download ghostDY.zip**](https://github.com/jackietang-zhuzhu/Ghost-Mouse-Pointer/releases/latest/download/ghostDY.zip)
 
 ## Install (Windows)
 
@@ -43,7 +43,7 @@ For personal use only. Please do not sell this pack or re-upload it as your own 
 
 ## 下载
 
-打开 [Releases](../../releases) 页面，下载最新的 ZIP 文件。
+[**⬇ 点这里下载 ghostDY.zip**](https://github.com/jackietang-zhuzhu/Ghost-Mouse-Pointer/releases/latest/download/ghostDY.zip)
 
 ## 安装方法（Windows）
 
