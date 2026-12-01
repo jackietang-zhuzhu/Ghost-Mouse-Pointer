@@ -6,7 +6,7 @@
 
 An animated Windows mouse cursor pack themed after Ghost from Call of Duty.
 
-[![Download](https://img.shields.io/badge/Download-Ghost%20Mouse%20Pointer-brightgreen?style=for-the-badge&logo=github)](https://github.com/jackietang-zhuzhu/Ghost-Mouse-Pointer/releases/latest/download/Ghost-Mouse-Pointer.zip)
+[![Download](https://img.shields.io/badge/Download-Ghost%20Mouse%20Pointer-brightgreen?style=for-the-badge&logo=github)](https://github.com/jackietang-zhuzhu/Ghost-Mouse-Pointer/releases/latest/download/ghostDY.zip)
 
 ### How to install
 
@@ -41,7 +41,7 @@ The pointers have to be set one by one. They cannot be changed all at once.
 
 ### Credits
 
-Original cursors made by **砂人电饭煲** (Xiaohongshu: @砂人电饭煲). Shared here with the original author's permission. If you are in China, please visit the original author's profile on Xiaohongshu.
+Original cursors made by **砂人电饭煲** (Xiaohongshu: @砂人电饭煲, formerly known as 虾仁电饭煲). Shared here with the original author's permission. If you are in China, please visit the original author's profile on Xiaohongshu.
 
 ### Disclaimer
 
@@ -53,7 +53,7 @@ This is an unofficial, non-commercial fan project. Call of Duty and the Ghost ch
 
 以《使命召唤》（Call of Duty）中的 Ghost 为主题的 Windows 动态鼠标指针套装。
 
-[![下载](https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-Ghost%20Mouse%20Pointer-brightgreen?style=for-the-badge&logo=github)](https://github.com/jackietang-zhuzhu/Ghost-Mouse-Pointer/releases/latest/download/Ghost-Mouse-Pointer.zip)
+[![下载](https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-Ghost%20Mouse%20Pointer-brightgreen?style=for-the-badge&logo=github)](https://github.com/jackietang-zhuzhu/Ghost-Mouse-Pointer/releases/latest/download/ghostDY.zip)
 
 ### 安装方法
 
@@ -88,7 +88,7 @@ This is an unofficial, non-commercial fan project. Call of Duty and the Ghost ch
 
 ### 版权说明
 
-原创指针由 **砂人电饭煲**（小红书：@砂人电饭煲）制作，已获得原作者授权分享。国内的朋友请直接前往原作者的小红书主页。
+原创指针由 **砂人电饭煲**（小红书：@砂人电饭煲，原名 虾仁电饭煲）制作，已获得原作者授权分享。国内的朋友请直接前往原作者的小红书主页。
 
 ### 免责声明
 
