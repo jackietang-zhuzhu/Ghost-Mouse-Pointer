@@ -1,6 +1,7 @@
 # Ghost Mouse Pointer
 
 **English** | [中文](#中文)
+![Preview](image.png)
 
 ## English
 
